@@ -1,0 +1,21 @@
+subject,description,category,priority
+Charged twice this month,I was charged twice for my subscription and need a refund as soon as possible.,billing,high
+Invoice shows wrong amount,The invoice for March shows a higher price than my plan. Please correct it.,billing,medium
+How do I download my invoice,Just wondering how to download past invoices from my account page.,billing,low
+App crashes on startup,The mobile app crashes immediately after I open it. I reinstalled and the error remains.,technical,high
+API returns 500 errors,Our integration gets 500 errors from your API since this morning. This is urgent as production is down.,technical,urgent
+Dashboard loads slowly,The dashboard takes over a minute to load. It was fine last week.,technical,medium
+Cannot reset password,I never receive the password reset email even after several attempts.,account,high
+Change email address,I would like to update the email address linked to my account.,account,low
+Account locked after login attempts,My account got locked and I cannot sign in. Please help me unlock it.,account,high
+Unauthorized login alert,I got an alert about a login from another country. I think my account was hacked.,account,urgent
+Package has not arrived,My order was supposed to arrive last week and tracking has not updated in 6 days.,shipping,medium
+Wrong item delivered,I received a different product than what I ordered. Very disappointed.,shipping,high
+Change delivery address,I entered the wrong address. How do I change the delivery address for my order?,shipping,low
+Feature request: dark mode,It would be great to have a dark mode in the web app. Just a suggestion.,general,low
+Great support experience,Thanks to your team for solving my issue quickly. Awesome service.,general,low
+Refund not received,It has been 14 days since you approved my refund and I still have not received the money.,billing,high
+Two factor code not working,The 2FA codes from my authenticator app are rejected every time.,account,high
+Export to CSV fails,Exporting my report to CSV fails with an error message every time.,technical,medium
+Order cancelled without notice,My order was cancelled and nobody told me. This is unacceptable and I am frustrated.,shipping,high
+Question about pricing plans,Can you explain the difference between the Pro and Team plans?,general,low
